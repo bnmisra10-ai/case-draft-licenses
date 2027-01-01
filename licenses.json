@@ -1,4 +1,4 @@
-{
+﻿{
  "keys": {
   "ea8da5052df28c82193ae727cc3b1a1bb66315a449f78000690c1a7f602ae193": {
    "status": "active",
@@ -7,6 +7,62 @@
   "92f2cb0a8efce76486f1bce20967aff562700ba82eeca84c42482c17af042975": {
    "status": "active",
    "device": "72212423E9EC"
+  },
+  "f0990a74035cc805a639cb92deea77a44840d9a8c429db6a735c6e5aebf67b27": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "fc8853bdc12f78775deea66f3c924310f732fdc27aae3c23ee28d8bdce768c1f": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "8f245b57c198c3e89885900a809c6926a42ba0e94476b59f7394cb0d9657132e": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "d4226c4f6133dc6ff9ecc9352ca3cc72665ab0a57bb3765f6b03c5159bc49bb6": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "e17baa0f6796dcfda4b08751cc88923506cbd02aab52fdb92b874119c2a0e482": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "d2af8df593f16d0c9bdfdf19ebc0ff8eeff38e8b97c8bdb02eb9c816b4a8ed5d": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "09f961c580688f146cc8e24e24457747023635205784b58fc02531ae41a4114b": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "1ca9ad175c52fe6b0a5dc20f90dc9845aad228954e9197075366a7f89bac9496": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "9bcdf50df4f416775a67e7e2ec9d565cba06d8ac44a54bfbd794010b49d4f80f": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "2c77f9a400bb3d4a2c06d1ce42656202ad5e5c250ff61c0ef2a75228891e5006": {
+   "status": "active",
+   "device": "72212423E9EC"
+  },
+  "blocked-LARC-5DAF80-524BBB-AE89BE": {
+   "status": "revoked",
+   "device": "LARC-5DAF80-524BBB-AE89BE"
+  },
+  "6300d063cf6d9768d79fbfbd8672bbe88b2fa645b58d1b44ffd3a7a481f6b3a9": {
+   "status": "revoked",
+   "device": "72212423E9EC"
+  },
+  "80b1027e6b48f38d55196fb48999ca74b0095859af9cc474ed85c09c01f5b7a1": {
+   "status": "active",
+   "device": "FE81C84920CD"
+  },
+  "b050d7583d683050eac1182b97b267de6622a0496c184add0d88825150c5c088": {
+   "status": "active",
+   "device": "FE81C84920CD"
   }
  }
 }
